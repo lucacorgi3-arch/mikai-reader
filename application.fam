@@ -1,0 +1,11 @@
+App(
+    appid="mikai_reader",
+    name="Mikai Reader",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="mikai_reader_app",
+    stack_size=4 * 1024,
+    targets=["f7"],
+    requires=[
+        "gui",
+    ],
+)
